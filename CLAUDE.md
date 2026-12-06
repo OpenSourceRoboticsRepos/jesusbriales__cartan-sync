@@ -43,3 +43,10 @@ docker build --progress=plain -t osrr/jesusbriales__cartan-sync:demo .
 docker run --rm --name osrr_cartansync osrr/jesusbriales__cartan-sync:demo
 docker run --rm -e DATASETS="intel kitti_00" -e ALGS=CartanSync osrr/jesusbriales__cartan-sync:demo
 ```
+
+<!-- osrr-prebuilt-image -->
+- Prebuilt image (instead of building): the fork's GitHub Actions workflow (`.github/workflows/osrr-docker.yml`)
+  builds this Dockerfile on every push to `osrr-replication` and publishes it as a public package (linux/amd64):
+  `docker pull ghcr.io/opensourceroboticsrepos/jesusbriales__cartan-sync:demo`
+  `docker tag ghcr.io/opensourceroboticsrepos/jesusbriales__cartan-sync:demo osrr/jesusbriales__cartan-sync:demo`
+  then use the same `docker run` command as above. The demo itself still runs locally (data/GPU as noted above).
