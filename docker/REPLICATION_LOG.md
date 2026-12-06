@@ -4,13 +4,13 @@ year: 2017
 repo: jesusbriales__cartan-sync
 url: https://bitbucket.org/jesusbriales/cartan-sync
 commit: 5302e72
-paper: Cartan-Sync: Fast and Global SE(d)-Synchronization
+paper: "Cartan-Sync: Fast and Global SE(d)-Synchronization"
 languages: C++, MATLAB
 ros: none
 upstream_docker: none
 replication_files: CLAUDE.md, Dockerfile, docker/run_demo.sh, docker/summarize.py
 base_image: ubuntu:16.04
-gpu_required: no
+gpu_required: "no"
 data: bundled (data/*.g2o, 28 MB)
 demo: runs the C++ Cartan-Sync and SE-Sync (Stiefel-Sync) solvers on 15 bundled 2D/3D/KITTI pose graphs and checks the a-posteriori global-optimality certificate of each run
 run_command: docker build --progress=plain -t osrr/jesusbriales__cartan-sync:demo . && docker run --rm --name osrr_cartansync osrr/jesusbriales__cartan-sync:demo
@@ -20,7 +20,7 @@ fixes: built out of source (README cmake sequence is wrong); demo strips FIX lin
 image_size: 506 MB
 build_minutes: 1
 work_minutes: 55
-date: 2026-12-05
+date: "2026-12-05"
 ---
 
 ## Summary
