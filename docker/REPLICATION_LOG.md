@@ -116,7 +116,8 @@ Comparison with paper Table I (f*, and Cartan-Sync / SE-Sync time in s; the pape
 ## How to reproduce
 
 ```bash
-cd /data/ecervera/OSRR/RAL/2017/repos/jesusbriales__cartan-sync
+git clone -b osrr-replication https://github.com/OpenSourceRoboticsRepos/jesusbriales__cartan-sync.git
+cd jesusbriales__cartan-sync
 docker build --progress=plain -t osrr/jesusbriales__cartan-sync:demo .
 docker run --rm --name osrr_cartansync osrr/jesusbriales__cartan-sync:demo            # ~4-6 min, prints the table + RESULT
 docker run --rm -e DATASETS="intel kitti_00" -e ALGS=CartanSync osrr/jesusbriales__cartan-sync:demo
